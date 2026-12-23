@@ -1,0 +1,167 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "unit": "basis_points",
+    "rounding_policy": "ROUND_HALF_UP",
+    "currency": "INR",
+    "disclaimer": "Reference baseline entries only. Always verify applicable HSN/SAC rates and effective dates against official CBIC notifications."
+  },
+  "rates": [
+    {
+      "code": "0401",
+      "code_type": "HSN",
+      "description": "Milk and cream, not concentrated nor containing added sugar",
+      "rate_bps": 0,
+      "cgst_bps": 0,
+      "sgst_bps": 0,
+      "igst_bps": 0,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline nil/exempt reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "4901",
+      "code_type": "HSN",
+      "description": "Printed books, brochures, leaflets and similar printed matter",
+      "rate_bps": 0,
+      "cgst_bps": 0,
+      "sgst_bps": 0,
+      "igst_bps": 0,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline nil/exempt reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "0902",
+      "code_type": "HSN",
+      "description": "Tea, whether or not flavoured",
+      "rate_bps": 500,
+      "cgst_bps": 250,
+      "sgst_bps": 250,
+      "igst_bps": 500,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 5% reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "3004",
+      "code_type": "HSN",
+      "description": "Medicaments for therapeutic or prophylactic uses (put up in measured doses)",
+      "rate_bps": 1200,
+      "cgst_bps": 600,
+      "sgst_bps": 600,
+      "igst_bps": 1200,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 12% reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "8471",
+      "code_type": "HSN",
+      "description": "Automatic data processing machines (laptops, desktops, servers)",
+      "rate_bps": 1800,
+      "cgst_bps": 900,
+      "sgst_bps": 900,
+      "igst_bps": 1800,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 18% reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "8517",
+      "code_type": "HSN",
+      "description": "Telephone sets, smartphones and telecom apparatus",
+      "rate_bps": 1800,
+      "cgst_bps": 900,
+      "sgst_bps": 900,
+      "igst_bps": 1800,
+      "effective_from": "2020-04-01",
+      "effective_to": null,
+      "source_note": "Post-revision 18% baseline — verify against official CBIC schedule."
+    },
+    {
+      "code": "8517",
+      "code_type": "HSN",
+      "description": "Telephone sets, smartphones and telecom apparatus (pre-Apr 2020)",
+      "rate_bps": 1200,
+      "cgst_bps": 600,
+      "sgst_bps": 600,
+      "igst_bps": 1200,
+      "effective_from": "2017-07-01",
+      "effective_to": "2020-03-31",
+      "source_note": "Historical 12% baseline prior to Apr 2020 revision — verify against official CBIC schedule."
+    },
+    {
+      "code": "998313",
+      "code_type": "SAC",
+      "description": "Information technology consulting and support services",
+      "rate_bps": 1800,
+      "cgst_bps": 900,
+      "sgst_bps": 900,
+      "igst_bps": 1800,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 18% reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "998314",
+      "code_type": "SAC",
+      "description": "Information technology design and development services",
+      "rate_bps": 1800,
+      "cgst_bps": 900,
+      "sgst_bps": 900,
+      "igst_bps": 1800,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 18% reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "998222",
+      "code_type": "SAC",
+      "description": "Accounting, auditing and bookkeeping services",
+      "rate_bps": 1800,
+      "cgst_bps": 900,
+      "sgst_bps": 900,
+      "igst_bps": 1800,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 18% reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "997212",
+      "code_type": "SAC",
+      "description": "Rental or leasing services involving own or leased non-residential property",
+      "rate_bps": 1800,
+      "cgst_bps": 900,
+      "sgst_bps": 900,
+      "igst_bps": 1800,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 18% reference — verify against official CBIC schedule."
+    },
+    {
+      "code": "996311",
+      "code_type": "SAC",
+      "description": "Room or unit accommodation services provided by hotels (general reference)",
+      "rate_bps": 1200,
+      "cgst_bps": 600,
+      "sgst_bps": 600,
+      "igst_bps": 1200,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Tariff-band dependent in practice — verify exact room-rate slab against official CBIC schedule."
+    },
+    {
+      "code": "8703",
+      "code_type": "HSN",
+      "description": "Motor cars and other motor vehicles for transport of persons (general baseline)",
+      "rate_bps": 2800,
+      "cgst_bps": 1400,
+      "sgst_bps": 1400,
+      "igst_bps": 2800,
+      "effective_from": "2017-07-01",
+      "effective_to": null,
+      "source_note": "Baseline 28% reference (excludes applicable compensation cess) — verify against official CBIC schedule."
+    }
+  ]
+}

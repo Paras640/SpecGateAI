@@ -1,0 +1,17 @@
+# Core Day 1: deterministic schema, Z3 solver, and tests (Python 3.11 / 3.12, Windows 10)
+pydantic>=2.7,<3.0
+z3-solver>=4.13,<5.0
+python-dotenv>=1.0,<2.0
+pytest>=8.0,<9.0
+
+# Phase 1 next modules (uncomment as each module is added)
+# fastapi>=0.115,<1.0
+# uvicorn[standard]>=0.30,<1.0
+# gradio>=6.0,<7.0
+# pdfplumber>=0.11,<1.0
+# pymupdf>=1.24,<2.0
+# pillow>=10.4,<12.0
+# tiktoken>=0.7,<1.0
+# httpx>=0.27,<1.0
+# psutil>=6.0,<7.0
+# paddleocr>=2.9,<3.0   # or easyocr>=1.7,<2.0
