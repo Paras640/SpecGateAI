@@ -22,7 +22,7 @@ from typing import Iterable
 
 import z3
 
-from app.rule_schema import (
+from backend.rule_schema import (
     ApprovedFact,
     ComparisonOp,
     ComparisonRule,

@@ -10,14 +10,14 @@ import pytest
 import z3
 from pydantic import ValidationError
 
-from app.rule_compiler import (
+from backend.rule_compiler import (
     GstRateEntry,
     GstRateSchedule,
     RuleCompiler,
     decide_retry,
     z3_round_half_up_div,
 )
-from app.rule_schema import (
+from backend.rule_schema import (
     ApprovedFact,
     ComparisonOp,
     ComparisonRule,

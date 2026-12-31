@@ -1,6 +1,7 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyc
 *$py.class
 *.so
 *.egg-info/
@@ -21,8 +22,11 @@ env/
 .env.*.local
 *.pem
 *.key
+client_secret*.json
+token*.json
 
-# Local runtime data & user storage
+# Documents & datasets (keep real bills/docs out of Git)
+*.pdf
 data/
 uploads/
 storage/
